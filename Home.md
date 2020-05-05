@@ -22,7 +22,7 @@ operations to modify and/or get information about the collection. The operations
 
 ```ruby
 stream = Stream::FromArray.new([1, 2, 3, 4])
-# or if you want to hide the class
+# or, if you want to hide the class
 stream = Stream.from_array([1, 2, 3, 4])
 ```
 
