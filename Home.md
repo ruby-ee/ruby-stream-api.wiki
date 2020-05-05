@@ -1,5 +1,14 @@
 ## Welcome
 
+Welcome to the Wiki! Here's what we got:
+
+* [What It Is](https://github.com/ruby-ee/ruby-stream-api/wiki#what-it-is)
+* [Stream From Array](https://github.com/ruby-ee/ruby-stream-api/wiki#stream-from-array)
+* [Generate an Infinite Steram](https://github.com/ruby-ee/ruby-stream-api/wiki#generate-an-infinite-stream)
+* [Methods](https://github.com/ruby-ee/ruby-stream-api/wiki#methods)
+
+## What It Is
+
 Inspired by Java 8's Stream API, ruby-stream-api aims to provide a wide range of useful Streams for Ruby.
 
 A Stream is a wrapper over a collection of elements offering a number of useful
