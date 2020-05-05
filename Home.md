@@ -4,7 +4,7 @@ Welcome to the Wiki! Here's what we got:
 
 * [What It Is](https://github.com/ruby-ee/ruby-stream-api/wiki#what-it-is)
 * [Stream From Array](https://github.com/ruby-ee/ruby-stream-api/wiki#stream-from-array)
-* [Generate an Infinite Steram](https://github.com/ruby-ee/ruby-stream-api/wiki#generate-an-infinite-stream)
+* [Generate an Infinite Stream](https://github.com/ruby-ee/ruby-stream-api/wiki#generate-an-infinite-stream)
 * [Methods](https://github.com/ruby-ee/ruby-stream-api/wiki#methods)
 
 ## What It Is
